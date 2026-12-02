@@ -10,16 +10,15 @@ body {
     line-height: 1.6;
 }
 
-body {
-    font-family: Arial, sans-serif;
-    background:FF1E7;
-    color: #326080;
-    
+
 }
 nav {
     background: #326080;
     color: white;
 
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
 
     c
 dhrjg  
